@@ -2,9 +2,12 @@
 
 ## নিজের কম্পিউটারে চালানো
 Node.js 22.9+ ও MongoDB লাগবে।
+
 1. `.env.example` কপি করে `.env` বানান, `ADMIN_PASSWORD` (৮+ অক্ষর) দিন।
 2. `npm install` তারপর `npm start`
 3. দোকান: http://localhost:3000 , অ্যাডমিন: http://localhost:3000/admin.html
+4. npm start
+5. Password: MyShop@2026
 
 ## অনলাইনে হোস্ট (Render + MongoDB Atlas)
 1. MongoDB Atlas-এ ক্লাস্টার ও ডাটাবেস ইউজার বানিয়ে connection string নিন; Network Access-এ হোস্টের IP অনুমতি দিন।
