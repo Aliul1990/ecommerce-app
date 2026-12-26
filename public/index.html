@@ -1,0 +1,10 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>দোকান</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1 id="shop">দোকান</h1><button id="open" class="primary">কার্ট (<span id="count">0</span>)</button></header>
+<main><div class="tools"><input id="search" type="search" placeholder="পণ্য খুঁজুন"><select id="cat"></select></div><div id="products" class="grid">লোড হচ্ছে…</div></main>
+<dialog id="cart"><div class="row"><h2>আপনার কার্ট</h2><button id="close">বন্ধ করুন</button></div><div id="items"></div>
+<form id="checkout"><input name="name" placeholder="আপনার নাম" required><input name="phone" type="tel" placeholder="মোবাইল (01XXXXXXXXX)" required><textarea name="address" placeholder="সম্পূর্ণ ঠিকানা" required></textarea>
+<select name="area"><option value="dhaka">ঢাকার ভেতরে</option><option value="outside">ঢাকার বাইরে</option></select>
+<select name="payment"><option value="cod">ক্যাশ অন ডেলিভারি</option></select>
+<div id="bk" hidden><p id="bkinfo"></p><input name="trxId" placeholder="বিকাশ TrxID"></div>
+<strong id="total"></strong><button class="primary">অর্ডার করুন</button></form><p id="msg" role="status"></p></dialog>
+<script src="common.js"></script><script src="script.js"></script></body></html>
